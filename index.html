@@ -1,0 +1,597 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>My Portfolio — Khashiya Rahman T</title>
+
+  <meta name="description" content="Personal portfolio: projects, skills & contact" />
+
+  <style>
+
+    :root{
+
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#6ee7b7; --glass: rgba(255,255,255,0.03);
+
+      --max-width:1100px;
+
+    }
+
+    *{box-sizing:border-box}
+
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef6;background:linear-gradient(180deg,#071226 0%, #081424 60%);}
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}/* NAV */
+
+header{backdrop-filter: blur(6px);position:sticky;top:12px;z-index:40}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+.brand{display:flex;gap:12px;align-items:center}
+
+.logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#072;}
+
+nav a{color:var(--muted);text-decoration:none;margin:0 8px;font-weight:600}
+
+nav a:hover{color:var(--accent)}
+
+.buttons{display:flex;gap:8px;align-items:center}
+
+.btn{padding:8px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);cursor:pointer}
+
+.btn.primary{background:linear-gradient(90deg,var(--accent),#60a5fa);color:#022}
+
+/* HERO */
+
+.hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:36px 0}
+
+.intro{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:28px;border-radius:14px}
+
+h1{margin:0 0 8px;font-size:32px}
+
+p.lead{margin:0 0 16px;color:var(--muted);line-height:1.5}
+
+.cta{display:flex;gap:10px}
+
+.profile-card{background:var(--card);padding:20px;border-radius:14px;color:var(--muted);box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+
+.avatar{width:100%;border-radius:10px;overflow:hidden}
+
+.avatar img{display:block;width:100%;height:auto}
+
+/* SECTIONS */
+
+section{margin-top:26px}
+
+.section-title{display:flex;align-items:center;justify-content:space-between}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+.card{background:var(--glass);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+
+.card h3{margin:0 0 8px}
+
+.skills{display:flex;gap:8px;flex-wrap:wrap}
+
+.skill{padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.03);background:rgba(255,255,255,0.01);font-weight:600;color:var(--muted)}
+
+/* PROJECTS */
+
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+.project{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);cursor:pointer;border:1px solid rgba(255,255,255,0.03)}
+
+.project img{width:100%;border-radius:8px;display:block}
+
+.project p{margin:8px 0 0;color:var(--muted)}
+
+/* CONTACT */
+
+form{display:grid;gap:12px}
+
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+
+textarea{min-height:120px}
+
+.muted{color:var(--muted)}
+
+footer{margin:36px 0 12px;color:var(--muted);text-align:center}
+
+/* RESPONSIVE */
+
+@media(max-width:920px){.hero{grid-template-columns:1fr}.projects,.grid-3{grid-template-columns:repeat(2,1fr)} }
+
+@media(max-width:560px){.nav{padding:8px}.projects,.grid-3{grid-template-columns:1fr}.logo{width:38px;height:38px}}
+
+/* small helpers */
+
+.center{display:flex;align-items:center;justify-content:center}
+
+.hidden{display:none}
+
+/* simple focus states */
+
+a:focus,input:focus,button:focus,textarea:focus{outline:3px solid rgba(110,231,183,0.12);outline-offset:3px}
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+
+      <div class="nav">
+
+        <div class="brand">
+
+          <div class="logo">KA</div>
+
+          <div>
+
+            <div style="font-weight:700">Khashiya Rahman T</div>
+
+            <div class="muted" style="font-size:12px">Frontend developer • Designer</div>
+
+          </div>
+
+        </div>
+
+        <nav aria-label="Main navigation">
+
+          <a href="#about">About</a>
+
+          <a href="#projects">Projects</a>
+
+          <a href="#skills">Skills</a>
+
+          <a href="#contact">Contact</a>
+
+        </nav>
+
+        <div class="buttons">
+
+          <button class="btn" id="themeToggle" aria-pressed="false">Toggle Theme</button>
+
+          <a class="btn primary" href="#contact">Hire me</a>
+
+        </div>
+
+      </div>
+
+    </header><main>
+
+  <section class="hero">
+
+    <div class="intro card">
+
+      <h1>Hi — I'm <span style="color:var(--accent)">Khashiya Rahman T</span></h1>
+
+      <p class="lead">I build accessible, performant websites and web apps. I love clean UI, tiny animations, and shipping polished code.</p>
+
+      <div class="cta">
+
+        <a class="btn primary" href="#projects">See projects</a>
+
+        <a class="btn" href="#contact">Get in touch</a>
+
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+
+        <div class="card" style="flex:1;min-width:160px">📌 Based in India</div>
+
+        <div class="card" style="min-width:160px">💼 Available for freelance</div>
+
+      </div>
+
+    </div>
+
+    <aside class="profile-card">
+
+      <div class="avatar">
+
+        <img src="https://picsum.photos/seed/profile/600/400" alt="Your avatar">
+
+      </div>
+
+      <h3 style="margin-top:12px">Contact</h3>
+
+      <p class="muted" style="margin:6px 0">khashiya1144@gmail.com</p>
+
+      <p class="muted" style="margin:6px 0">+91 6369813165</p>
+
+      <div style="margin-top:12px" class="skills">
+
+        <span class="skill">HTML</span>
+
+        <span class="skill">CSS</span>
+
+        <span class="skill">JS</span>
+
+        <span class="skill">React</span>
+
+      </div>
+
+    </aside>
+
+  </section>
+
+  <section id="about">
+
+    <div class="section-title">
+
+      <h2>About</h2>
+
+      <div class="muted">A short intro</div>
+
+    </div>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+
+      <div class="card" style="flex:2;min-width:260px">
+
+        <p>I’m a frontend developer focused on building delightful, performant user experiences. I’ve worked on projects that improved conversions, accessibility, and developer velocity.</p>
+
+        <ul class="muted">
+
+          <li>3+ years building web apps</li>
+
+          <li>Accessible & responsive-first approach</li>
+
+          <li>Open to remote & freelance work</li>
+
+        </ul>
+
+      </div>
+
+      <div class="card" style="flex:1;min-width:200px">
+
+        <h3>Quick facts</h3>
+
+        <p class="muted">Education: BCA / Computer Application</p>
+
+        <p class="muted">Tools: VS Code, Git, Figma</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="projects">
+
+    <div class="section-title" style="margin-bottom:12px">
+
+      <h2>Projects</h2>
+
+      <div class="muted">Click a project to view details</div>
+
+    </div>
+
+    <div class="projects" aria-live="polite">
+
+      <article class="project" tabindex="0" data-title="Project One" data-desc="A landing page built with vanilla JS and CSS. Includes forms and smooth animations." data-img="https://picsum.photos/seed/p1/800/450">
+
+        <img src="https://picsum.photos/seed/p1/800/450" alt="Project one screenshot">
+
+        <h3>Landing Page</h3>
+
+        <p class="muted">Vanilla JS • CSS • Responsive</p>
+
+      </article>
+
+      <article class="project" tabindex="0" data-title="Project Two" data-desc="A small React app that tracks tasks and persists to localStorage." data-img="https://picsum.photos/seed/p2/800/450">
+
+        <img src="https://picsum.photos/seed/p2/800/450" alt="Project two screenshot">
+
+        <h3>Todo App</h3>
+
+        <p class="muted">React • LocalStorage • Tiny</p>
+
+      </article>
+
+      <article class="project" tabindex="0" data-title="Project Three" data-desc="A data-visualization dashboard using Chart.js." data-img="https://picsum.photos/seed/p3/800/450">
+
+        <img src="https://picsum.photos/seed/p3/800/450" alt="Project three screenshot">
+
+        <h3>Dashboard</h3>
+
+        <p class="muted">Charts • API Integration</p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <section id="skills">
+
+    <div class="section-title">
+
+      <h2>Skills</h2>
+
+      <div class="muted">Tools & technologies</div>
+
+    </div>
+
+    <div class="grid-3" style="margin-top:12px">
+
+      <div class="card">
+
+        <h3>Frontend</h3>
+
+        <div class="skills" style="margin-top:10px">
+
+          <span class="skill">HTML</span>
+
+          <span class="skill">CSS</span>
+
+          <span class="skill">JavaScript</span>
+
+          <span class="skill">React</span>
+
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Design</h3>
+
+        <div style="margin-top:10px" class="muted">Figma • Prototyping • Accessibility</div>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Dev Tools</h3>
+
+        <div style="margin-top:10px" class="muted">Git • Node • Vite • Chrome DevTools</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="contact">
+
+    <div class="section-title" style="margin-bottom:12px">
+
+      <h2>Contact</h2>
+
+      <div class="muted">Send a message</div>
+
+    </div>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+
+      <form class="card" style="flex:1;min-width:300px" id="contactForm" novalidate>
+
+        <label class="muted">Name <input type="text" id="name" required placeholder="Your name"></label>
+
+        <label class="muted">Email <input type="email" id="email" required placeholder="khashiya1144@gmail.com"></label>
+
+        <label class="muted">Message <textarea id="message" required placeholder="Short message..."></textarea></label>
+
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px">
+
+          <button type="reset" class="btn">Reset</button>
+
+          <button type="submit" class="btn primary">Send</button>
+
+        </div>
+
+        <p id="formMsg" class="muted" aria-live="polite" style="margin-top:8px"></p>
+
+      </form>
+
+      <div class="card" style="flex:1;min-width:260px">
+
+        <h3>Let's talk</h3>
+
+        <p class="muted">Prefer email? <a href="mailto:khashiya1144@gmail.com">khashiya1144@gmail.com</a></p>
+
+        <p class="muted">Or connect on GitHub / LinkedIn</p>
+
+        <div style="margin-top:8px;display:flex;gap:8px">
+
+          <a class="btn" href="#">GitHub</a>
+
+          <a class="btn" href="#">LinkedIn</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  © <span id="year"></span> khashiya Rahman T·|Web designer ❤️💙
+
+</footer>
+
+  </div>  <!-- Project modal (simple) -->  <div id="modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;z-index:60">
+
+    <div style="max-width:820px;width:100%;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);box-shadow:0 30px 60px rgba(2,6,23,0.7);position:relative">
+
+      <button id="closeModal" aria-label="Close" style="position:absolute;right:12px;top:12px" class="btn">✕</button>
+
+      <h3 id="modalTitle">Project</h3>
+
+      <img id="modalImg" src="" alt="" style="width:100%;border-radius:8px;margin-top:8px">
+
+      <p id="modalDesc" style="margin-top:12px" class="muted"></p>
+
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+
+        <a id="viewSite" class="btn">View</a>
+
+        <a id="viewCode" class="btn">Code</a>
+
+      </div>
+
+    </div>
+
+  </div>  <script>
+
+    // small UI scripts
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // projects -> modal
+
+    const projects = document.querySelectorAll('.project');
+
+    const modal = document.getElementById('modal');
+
+    const modalImg = document.getElementById('modalImg');
+
+    const modalTitle = document.getElementById('modalTitle');
+
+    const modalDesc = document.getElementById('modalDesc');
+
+    const closeModal = document.getElementById('closeModal');
+
+    projects.forEach(p=>{
+
+      p.addEventListener('click', ()=> openProject(p));
+
+      p.addEventListener('keypress', (e)=>{ if(e.key === 'Enter') openProject(p); });
+
+    });
+
+    function openProject(el){
+
+      modalTitle.textContent = el.dataset.title;
+
+      modalDesc.textContent = el.dataset.desc;
+
+      modalImg.src = el.dataset.img;
+
+      modal.classList.remove('hidden');
+
+      document.body.style.overflow = 'hidden';
+
+    }
+
+    closeModal.addEventListener('click', close);
+
+    modal.addEventListener('click', (e)=>{ if(e.target === modal) close(); });
+
+    function close(){ modal.classList.add('hidden'); document.body.style.overflow = ''; }
+
+    // simple theme toggle (persist in localStorage)
+
+    const themeToggle = document.getElementById('themeToggle');
+
+    const prefer = localStorage.getItem('theme') || 'dark';
+
+    setTheme(prefer);
+
+    themeToggle.addEventListener('click', ()=>{
+
+      const next = document.documentElement.style.getPropertyValue('--bg') ? (localStorage.getItem('theme') === 'dark' ? 'light' : 'dark') : 'dark';
+
+      setTheme(next);
+
+    });
+
+    function setTheme(t){
+
+      if(t === 'light'){
+
+        document.documentElement.style.setProperty('--bg','#f6f8fb');
+
+        document.documentElement.style.setProperty('--card','#ffffff');
+
+        document.documentElement.style.setProperty('--muted','#475569');
+
+        document.documentElement.style.setProperty('--accent','#7c3aed');
+
+        localStorage.setItem('theme','light');
+
+        themeToggle.setAttribute('aria-pressed','true');
+
+      } else {
+
+        document.documentElement.style.setProperty('--bg','#0f1724');
+
+        document.documentElement.style.setProperty('--card','#0b1220');
+
+        document.documentElement.style.setProperty('--muted','#9aa4b2');
+
+        document.documentElement.style.setProperty('--accent','#6ee7b7');
+
+        localStorage.setItem('theme','dark');
+
+        themeToggle.setAttribute('aria-pressed','false');
+
+      }
+
+    }
+
+    // contact form: local validation (no real email sending)
+
+    const form = document.getElementById('contactForm');
+
+    const formMsg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', (e)=>{
+
+      e.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+
+      const email = document.getElementById('email').value.trim();
+
+      const message = document.getElementById('message').value.trim();
+
+      if(!name || !email || !message){ formMsg.textContent = 'Please fill all fields.'; return }
+
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ formMsg.textContent = 'Please enter a valid email.'; return }
+
+      formMsg.textContent = 'Thanks! Your message was received (demo).';
+
+      form.reset();
+
+      // TODO: hook to Netlify Forms / Formspree / server
+
+    });
+
+    // smooth scrolling for internal links
+
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+
+      a.addEventListener('click', (e)=>{
+
+        const href = a.getAttribute('href');
+
+        if(href.length>1){
+
+          e.preventDefault();
+
+          document.querySelector(href).scrollIntoView({behavior:'smooth',block:'start'});
+
+        }
+
+      });
+
+    });
+
+  </script></body>
+
+</html>
